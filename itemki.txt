@@ -1,0 +1,50 @@
+Sztylet;0.5;40
+Łuk;1.5;120
+Kusza;3.0;200
+Kołczan strzał;1.0;25
+Hełm skórzany;1.2;50
+Hełm stalowy;2.5;120
+Rękawice bojowe;0.5;30
+Buty podróżne;1.0;40
+Płaszcz niewidzialności;0.8;1500
+Złoty pierścień;0.05;500
+Srebrny amulet;0.1;200
+Magiczna różdżka;0.7;350
+Kostur maga;2.5;180
+Księga zaklęć;1.2;250
+Zwój teleportacji;0.1;100
+Wielki diament;0.1;2000
+Rubin;0.05;800
+Szmaragd;0.05;700
+Srebrna taca;1.5;80
+Złoty puchar;1.0;300
+Lina konopna;2.0;15
+Hak z liną;2.5;30
+Pochodnia;0.5;5
+Hubka i krzesiwo;0.1;10
+Namiot;5.0;100
+Śpiwór;1.5;40
+Bukłak z wodą;1.0;5
+Racje żywnościowe;2.0;25
+Kociołek;3.0;35
+Zioła lecznicze;0.2;30
+Fiolka z trucizną;0.1;150
+Zestaw wytrychów;0.2;120
+Mapa skarbów;0.1;200
+Mosiężny kompas;0.2;120
+Złota luneta;0.5;400
+Naszyjnik z pereł;0.3;450
+Klejnot rodowy;0.2;600
+Smocza łuska;1.5;800
+Ząb wampira;0.1;120
+Róg jednorożca;1.0;1000
+Skóra niedźwiedzia;4.0;70
+Wilcze futro;2.0;40
+Czaszka orka;1.0;10
+Magiczny kryształ;0.5;500
+Eliksir many;0.2;75
+Mikstura siły;0.3;120
+Antidotum;0.1;60
+Ruda żelaza;4.0;20
+Sztabka złota;5.0;2500
+Zardzewiały miecz;2.5;5
